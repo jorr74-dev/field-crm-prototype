@@ -1,0 +1,36 @@
+# databases are generated, never committed
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.building
+
+# generated sample source files (python sample_data.py recreates them)
+sample_data/
+
+# private source exports, if you point the loader at real data keep it out of the repo
+data/
+exports/
+*.csv
+*.xlsx
+
+# run output, logs, backups
+*.log
+logs/
+*_output.txt
+*output*.txt
+_bak*/
+*.bak
+*.orig
+
+# secrets / local config
+.env
+.env.*
+
+# python / test scratch
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/_tmp/

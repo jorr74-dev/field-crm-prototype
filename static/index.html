@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field CRM - PROTOTYPE</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="gh">
+  <a class="brand" href="#/home"><span class="mark">FC</span><span class="bname">Field CRM<small>Sales CRM</small></span><span class="proto">PROTOTYPE v1</span></a>
+  <div class="gsearch">
+    <input id="gs" type="search" placeholder="Search accounts and buyers..." autocomplete="off" aria-label="Search accounts and buyers">
+    <div id="gsres" class="gsres" hidden></div>
+  </div>
+  <div class="who">
+    <label for="userpick">Viewing as (PROTOTYPE picker, no password)</label>
+    <select id="userpick"></select>
+  </div>
+</header>
+<nav id="nav" class="tabs" aria-label="Main"></nav>
+<div class="banner" id="banner">PROTOTYPE - local only, manager-only data. Calendar activities and notes marked DEMO are sample rows, not ACT history.</div>
+<div id="msg" role="status"></div>
+<main id="main"></main>
+<div id="modal" class="modal" hidden></div>
+<script src="/states.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
